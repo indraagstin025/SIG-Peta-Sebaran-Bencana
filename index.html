@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Beranda - SIG Bencana Indonesia 2025</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    
+    <nav>
+      <div class="nav-logo">
+        Sistem Informasi Geografis
+        <span>Nusantara</span>
+      </div>
+
+      <div class="hamburger" onclick="toggleMenu()">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </div>
+
+      <div class="nav-links" id="navLinks">
+        <a href="./index.html" class="active">Beranda</a>
+        <a href="./peta.html">Peta Sebaran</a>
+        <a href="./informasi.html">Informasi</a>
+      </div>
+    </nav>
+
+    <main>
+      <div class="hero-section">
+        <div class="hero-content">
+          <h1>
+            Kaleidoskop Bencana <br />
+            <span class="highlight">Indonesia</span> Tahun 2025
+          </h1>
+          <p>Sistem Informasi Geografis terintegrasi untuk pemetaan titik bencana Hidrometeorologi & Geologi secara real-time dan historis.</p>
+
+          <a href="./peta.html" class="btn-utama">Lihat Peta Interaktif &rarr;</a>
+        </div>
+      </div>
+
+      <section class="stats-container">
+        <div class="stat-card">
+            <h2>3+</h2>
+            <p>Provinsi Terdampak<br>(Desember 2025)</p>
+        </div>
+        <div class="stat-card">
+            <h2>900+</h2>
+            <p>Total Korban Jiwa<br>(Data BNPB Terkini)</p>
+        </div>
+        <div class="stat-card">
+            <h2>Live</h2>
+            <p>Monitoring Gempa<br>(API BMKG)</p>
+        </div>
+      </section>
+
+      <section class="features-section">
+          <div class="section-header">
+              <h2>Mengapa Sistem Ini <span class="highlight">Berbeda?</span></h2>
+              <p>Menggabungkan berbagai sumber data untuk analisis kebencanaan yang lebih akurat.</p>
+          </div>
+
+          <div class="features-grid">
+              <div class="feature-card">
+                  <div class="icon">🌊</div>
+                  <h3>Multi-Hazard Map</h3>
+                  <p>Tidak hanya memantau gempa, tetapi juga banjir bandang, tanah longsor, dan erupsi gunung api dalam satu peta.</p>
+              </div>
+              
+              <div class="feature-card">
+                  <div class="icon">📡</div>
+                  <h3>Real-time Data</h3>
+                  <p>Terhubung langsung dengan Open Data API BMKG untuk mendapatkan informasi gempa bumi terkini (M 5.0+).</p>
+              </div>
+
+              <div class="feature-card">
+                  <div class="icon">📂</div>
+                  <h3>Arsip Historis</h3>
+                  <p>Menyimpan rekam jejak bencana besar sepanjang tahun 2024 sebagai bahan evaluasi dan mitigasi.</p>
+              </div>
+          </div>
+      </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 SIG Nusantara. Dikembangkan oleh <b>Indra Agustin</b>.</p>
+    </footer>
+
+    <script>
+      function toggleMenu() {
+        const nav = document.getElementById("navLinks");
+        nav.classList.toggle("active");
+      }
+    </script>
+  </body>
+</html>

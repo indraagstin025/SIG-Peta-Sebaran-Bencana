@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Informasi - SIG Nusantara</title>
+    
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    
+    <nav>
+      <div class="nav-logo">
+        Sistem Informasi Geografis
+        <span>Nusantara</span>
+      </div>
+
+      <div class="hamburger" onclick="toggleMenu()">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </div>
+
+      <div class="nav-links" id="navLinks">
+        <a href="./index.html">Beranda</a>
+        <a href="./peta.html">Peta Sebaran</a>
+        <a href="./informasi.html" class="active">Informasi</a>
+      </div>
+    </nav>
+
+    <main>
+      <div class="info-container">
+        <h1 class="page-title">Tentang <span class="highlight">Aplikasi</span></h1>
+
+        <div class="info-grid">
+          
+          <div class="info-card">
+            <h3>📂 Deskripsi Sistem</h3>
+            <p><strong>SIG Nusantara</strong> adalah aplikasi pemetaan berbasis web yang dirancang untuk memvisualisasikan data bencana alam di Indonesia secara interaktif.</p>
+            <p>Sistem ini mengintegrasikan data historis bencana hidrometeorologi (banjir & longsor) dengan data seismik (gempa bumi) secara real-time.</p>
+          </div>
+
+          <div class="info-card">
+            <h3>📡 Sumber Data</h3>
+            <ul>
+              <li><strong>BNPB & Berita Nasional:</strong> Data kejadian banjir, tanah longsor, dan erupsi gunung api (2024-2025).</li>
+              <li><strong>BMKG Open API:</strong> Data gempa bumi terkini (M ≥ 5.0) secara <em>real-time</em>.</li>
+              <li><strong>OpenStreetMap:</strong> Penyedia peta dasar (Basemap).</li>
+            </ul>
+          </div>
+
+          <div class="info-card">
+            <h3>🎓 Profil Pengembang</h3>
+            <div class="profile-section">
+              <div class="profile-img">👤</div>
+
+              <p>Dibuat untuk memenuhi tugas mata kuliah Sistem Informasi Geografis.</p>
+
+              <h4 style="margin: 0; color: #1a1a2e">Indra Agustin</h4>
+              <p style="margin: 0; font-size: 0.9rem; color: #e94560">NIM: 714230051</p>
+              <p style="font-size: 0.8rem">Universitas Logistik dan Bisnis Internasional</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </main>
+
+    <script>
+      function toggleMenu() {
+        const nav = document.getElementById("navLinks");
+        nav.classList.toggle("active");
+      }
+    </script>
+    
+  </body>
+</html>
